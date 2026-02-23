@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>ImmersiHome — Contact</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+
+    <div class="brand">
+      <img src="./assets/logo.png" alt="ImmersiHome" class="logo">
+      <span class="logo-tagline">Visitez autrement. Comprenez mieux.</span>
+    </div>
+
+    <nav id="nav">
+      <a href="./index.html">Accueil</a>
+      <a href="./features.html">Fonctionnalités</a>
+      <a href="./pricing.html">Tarifs</a>
+      <a href="./team.html">Équipe</a>
+      <a href="faq.html">FAQ</a>
+      <a href="./contact.html"class="active">Contact</a>
+    </nav>
+
+    <button id="burger">☰</button>
+  </div>
+</header>
+<section class="section light">
+  <div class="container">
+    <h1>Nous contacter</h1>
+    <p>
+      Une question ? Une demande de démonstration ?
+      Contactez notre équipe commerciale.
+    </p>
+
+    <form class="order-form">
+      <div class="form-grid">
+
+        <input type="text" placeholder="Nom de l’entreprise" required>
+        <input type="text" placeholder="Nom et prénom" required>
+        <input type="email" placeholder="Adresse e-mail professionnelle" required>
+        <input type="tel" placeholder="Téléphone">
+
+        <select required>
+          <option value="">Type de demande</option>
+          <option>Démonstration</option>
+          <option>Devis personnalisé</option>
+          <option>Question sur les offres</option>
+          <option>Autre</option>
+        </select>
+
+        <textarea placeholder="Votre message"></textarea>
+
+        <button class="btn primary" type="submit">
+          Envoyer la demande
+        </button>
+
+      </div>
+    </form>
+
+    <p class="notice">
+      📍 12 rue de l’Innovation, 77000 Melun — France<br>
+      📧 contact@immersihome.fr — 📞 01 23 45 67 89
+    </p>
+
+  </div>
+</section>
+<footer>
+  <img src="./assets/logo-iut.png" alt="Logo IUT" class="footer-logo">
+
+  <p><strong>ImmersiHome</strong></p>
+
+  <p>
+    Jordan Aristil · Evan Giloppé · Mathëo Salavin--Moura · Kelyan Pierre-Louis
+  </p>
+</footer>
+<script src="./script.js"></script>
+</body>
+</html>
